@@ -4,7 +4,7 @@
 
 ## 生成可编辑工程
 
-已在 Blender 5.3 上测试。进入 `lab-fermenter` 目录运行以下命令。若 Blender 未加入 PATH，请将 `blender` 换成本机可执行文件路径。脚本只在后台模式运行，不依赖 MCP、外部模型或贴图。再次运行前请另存对生成文件所做的修改。
+已在 Blender 5.3 上测试。进入 `Bioengineering/Fermentation/Lab-Fermenter` 目录运行以下命令。若 Blender 未加入 PATH，请将 `blender` 换成本机可执行文件路径。脚本只在后台模式运行，不依赖 MCP、外部模型或贴图。再次运行前请另存对生成文件所做的修改。
 
 ```sh
 blender -b --factory-startup --python-exit-code 1 -P src/model.py -P src/animate.py
