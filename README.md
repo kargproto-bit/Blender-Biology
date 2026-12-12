@@ -4,6 +4,12 @@
 
 A collection of Blender-based 3D models, animations, and scientific visualizations for biology and bioengineering.
 
+## 动物细胞
+
+[V2.0 静态模型](Cell-Biology/Animal-Cell/V2.0/AnimalCell-V2.blend) · [V2.1 字幕讲解动画](Cell-Biology/Animal-Cell/V2.1/AnimalCell-V2.1.mp4) · [项目说明与源码](Cell-Biology/Animal-Cell/)
+
+静态版可查看细胞斜切面和局部放大图。动画版用 20 秒展示六种结构的分解、转动和归位。
+
 ## 实验室玻璃发酵罐
 
 [查看项目与运行说明](Bioengineering/Fermentation/Lab-Fermenter/README.md) · [建模脚本](Bioengineering/Fermentation/Lab-Fermenter/src/model.py) · [动画脚本](Bioengineering/Fermentation/Lab-Fermenter/src/animate.py) · [循环检查](Bioengineering/Fermentation/Lab-Fermenter/src/check_loop.py)
@@ -14,7 +20,7 @@ A collection of Blender-based 3D models, animations, and scientific visualizatio
 
 | 学科 | 已收录项目 |
 | --- | --- |
-| [细胞生物学](Cell-Biology/) | 暂无 |
+| [细胞生物学](Cell-Biology/) | [动物细胞](Cell-Biology/Animal-Cell/) |
 | [分子生物学](Molecular-Biology/) | 暂无 |
 | [微生物学](Microbiology/) | 暂无 |
 | [生物化学](Biochemistry/) | 暂无 |
